@@ -1,0 +1,9 @@
+Add swashBuckle.aspnetcore package
+
+Implement in program.cs file
+Configure service AddSwaggerGen
+
+register app.UseSwagger in middleware
+register app.UseSwaggerUI in middleware
+
+Use the url: localhost:PORT/Swagger
